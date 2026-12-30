@@ -133,7 +133,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for coding guidelines.
 
 ## 📜 License
 
-Private learning project — not yet intended for public distribution.
+This project is licensed under the [MIT License](./LICENSE).
 
 ---
 
